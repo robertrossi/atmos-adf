@@ -1,0 +1,16 @@
+{
+	"name": "rg-atmos-dev-westus2-001",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "westus2",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "6bd24bac-f214-4327-8e3d-8adf576199cf",
+		"tenantId": "2fc4a6ee-5608-42c4-b474-0c774dde4721"
+	}
+}
