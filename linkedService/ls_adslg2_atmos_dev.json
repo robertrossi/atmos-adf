@@ -1,0 +1,10 @@
+{
+	"name": "ls_adslg2_atmos_dev",
+	"properties": {
+		"annotations": [],
+		"type": "AzureBlobFS",
+		"typeProperties": {
+			"url": "https://saatmusdevwestus2001.dfs.core.windows.net/"
+		}
+	}
+}
