@@ -1,9 +1,21 @@
 {
-	"name": "ds_json_visualcrossing_src_dev",
+	"name": "ds_json_vusialcrossing_src_dev",
 	"properties": {
+		"description": "'",
 		"linkedServiceName": {
 			"referenceName": "ls_https_visualcrossing_dev",
 			"type": "LinkedServiceReference"
+		},
+		"parameters": {
+			"city": {
+				"type": "string"
+			},
+			"date": {
+				"type": "string"
+			},
+			"apikey": {
+				"type": "string"
+			}
 		},
 		"folder": {
 			"name": "VisualCrossing"
@@ -12,7 +24,11 @@
 		"type": "Json",
 		"typeProperties": {
 			"location": {
-				"type": "HttpServerLocation"
+				"type": "HttpServerLocation",
+				"relativeUrl": {
+					"value": "@concat(dataset().city, '/', dataset().date, '?unitGroup=metric&key=', dataset().apikey)",
+					"type": "Expression"
+				}
 			}
 		},
 		"schema": {}
